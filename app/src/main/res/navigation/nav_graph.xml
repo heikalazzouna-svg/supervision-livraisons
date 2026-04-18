@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/adminShellFragment">
+
+    <fragment
+        android:id="@+id/adminShellFragment"
+        android:name="com.example.supervisionlivraisons.controleur.AdminShellFragment"
+        android:label="Admin" />
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.supervisionlivraisons.controleur.DashboardFragment"
+        android:label="Tableau de bord">
+
+        <action
+            android:id="@+id/to_liste"
+            app:destination="@id/listeLivraisonsFragment" />
+        <action
+            android:id="@+id/to_jour"
+            app:destination="@id/livraisonsJourFragment" />
+        <action
+            android:id="@+id/to_recherche"
+            app:destination="@id/rechercheFragment" />
+        <action
+            android:id="@+id/to_messagerie"
+            app:destination="@id/messagerieFragment" />
+        <action
+            android:id="@+id/to_statistiques"
+            app:destination="@id/statistiquesFragment" />
+        <action
+            android:id="@+id/to_scanner"
+            app:destination="@id/scannerFragment" />
+        <action
+            android:id="@+id/to_profil"
+            app:destination="@id/profilFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scannerFragment"
+        android:name="com.example.supervisionlivraisons.controleur.ScannerFragment"
+        android:label="Scanner QR Code" />
+    <fragment
+        android:id="@+id/profilFragment"
+        android:name="com.example.supervisionlivraisons.controleur.ProfilFragment"
+        android:label="Profil" />
+
+    <fragment
+        android:id="@+id/listeLivraisonsFragment"
+        android:name="com.example.supervisionlivraisons.controleur.ListeLivraisonsFragment"
+        android:label="Toutes les livraisons" />
+
+    <fragment
+        android:id="@+id/livraisonsJourFragment"
+        android:name="com.example.supervisionlivraisons.controleur.LivraisonsJourFragment"
+        android:label="Livraisons du jour" />
+
+    <fragment
+        android:id="@+id/rechercheFragment"
+        android:name="com.example.supervisionlivraisons.controleur.RechercheFragment"
+        android:label="Recherche" />
+
+    <fragment
+        android:id="@+id/messagerieFragment"
+        android:name="com.example.supervisionlivraisons.controleur.MessagerieFragment"
+        android:label="Messagerie">
+        <action
+            android:id="@+id/to_conversation"
+            app:destination="@id/conversationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/conversationFragment"
+        android:name="com.example.supervisionlivraisons.controleur.ConversationFragment"
+        android:label="Conversation">
+        <argument
+            android:name="livreurId"
+            app:argType="integer" />
+        <argument
+            android:name="nomLivreur"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/statistiquesFragment"
+        android:name="com.example.supervisionlivraisons.controleur.StatistiquesFragment"
+        android:label="Statistiques" />
+
+    <fragment
+        android:id="@+id/mesLivraisonsFragment"
+        android:name="com.example.supervisionlivraisons.livreur.MesLivraisonsFragment"
+        android:label="Mes livraisons">
+
+        <action
+            android:id="@+id/to_detail"
+            app:destination="@id/detailLivraisonFragment" />
+        <action
+            android:id="@+id/to_mes_retours"
+            app:destination="@id/mesRetoursFragment" />
+        <action
+            android:id="@+id/to_scanner_livreur"
+            app:destination="@id/scannerLivreurFragment" />
+        <action
+            android:id="@+id/to_messages_controleur"
+            app:destination="@id/messagesControleurFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scannerLivreurFragment"
+        android:name="com.example.supervisionlivraisons.livreur.ScannerLivreurFragment"
+        android:label="Scanner QR Code" />
+
+    <fragment
+        android:id="@+id/mesRetoursFragment"
+        android:name="com.example.supervisionlivraisons.livreur.MesRetoursFragment"
+        android:label="Mes retours" />
+
+    <fragment
+        android:id="@+id/messagesControleurFragment"
+        android:name="com.example.supervisionlivraisons.livreur.MessagesControleurFragment"
+        android:label="Messages contrôleur" />
+
+    <fragment
+        android:id="@+id/retoursEnAttenteFragment"
+        android:name="com.example.supervisionlivraisons.controleur.RetoursEnAttenteFragment"
+        android:label="Retours en attente" />
+    <fragment
+        android:id="@+id/detailLivraisonFragment"
+        android:name="com.example.supervisionlivraisons.livreur.DetailLivraisonFragment"
+        android:label="Détail livraison">
+
+        <argument
+            android:name="nocde"
+            app:argType="integer" />
+        <action
+            android:id="@+id/to_modifier"
+            app:destination="@id/modifierLivraisonFragment" />
+        <action
+            android:id="@+id/to_urgence"
+            app:destination="@id/messagerieUrgenceFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/modifierLivraisonFragment"
+        android:name="com.example.supervisionlivraisons.livreur.ModifierLivraisonFragment"
+        android:label="Modifier livraison">
+
+        <argument
+            android:name="nocde"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/messagerieUrgenceFragment"
+        android:name="com.example.supervisionlivraisons.livreur.MessagerieUrgenceFragment"
+        android:label="Message urgence">
+
+        <argument
+            android:name="nocde"
+            app:argType="integer" />
+        <argument
+            android:name="telclt"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

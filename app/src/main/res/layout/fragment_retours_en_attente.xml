@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/dashboard_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvTitleRetoursAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Retours en attente de dépôt"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1F4E79" />
+
+        <TextView
+            android:id="@+id/tvSubtitleRetoursAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Packages signalés par les livreurs et à confirmer au dépôt"
+            android:textSize="13sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:id="@+id/layoutRetoursAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>

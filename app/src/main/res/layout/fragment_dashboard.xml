@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    android:background="@color/dashboard_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/space_xl"
+        android:paddingTop="@dimen/space_md"
+        android:paddingEnd="@dimen/space_xl"
+        android:paddingBottom="@dimen/space_xl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="@dimen/space_xl">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                style="@style/DashboardWelcomeText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_xs" />
+
+            <TextView
+                android:id="@+id/tvDate"
+                style="@style/DashboardDateText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:layout_marginBottom="@dimen/space_xl">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginEnd="@dimen/space_sm"
+                android:layout_marginBottom="@dimen/space_sm"
+                android:background="@drawable/card_stat_blue"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:elevation="@dimen/elevation_sm">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="@dimen/space_sm">
+
+                    <TextView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/dashboard_badge_blue"
+                        android:gravity="center"
+                        android:text="T"
+                        android:textColor="@android:color/white"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        style="@style/DashboardMetricCodeText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="PKG"
+                        android:textColor="@color/semantic_blue"
+                        android:layout_marginStart="@dimen/space_sm" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvTotal"
+                    style="@style/DashboardMetricValueText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/brand_blue_dark"
+                    android:layout_marginBottom="2dp" />
+
+                <TextView
+                    style="@style/DashboardMetricLabelText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total"
+                    android:textColor="@color/text_muted" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginStart="@dimen/space_sm"
+                android:layout_marginBottom="@dimen/space_sm"
+                android:background="@drawable/card_stat_green"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:elevation="@dimen/elevation_sm">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="@dimen/space_sm">
+
+                    <TextView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/dashboard_badge_orange"
+                        android:gravity="center"
+                        android:text="C"
+                        android:textColor="@android:color/white"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        style="@style/DashboardMetricCodeText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="LIV"
+                        android:textColor="@color/semantic_orange"
+                        android:layout_marginStart="@dimen/space_sm" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvEnCours"
+                    style="@style/DashboardMetricValueText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/semantic_orange"
+                    android:layout_marginBottom="2dp" />
+
+                <TextView
+                    style="@style/DashboardMetricLabelText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="En cours"
+                    android:textColor="@color/text_muted" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginEnd="@dimen/space_sm"
+                android:layout_marginTop="@dimen/space_sm"
+                android:background="@drawable/card_stat_teal"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:elevation="@dimen/elevation_sm">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="@dimen/space_sm">
+
+                    <TextView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/dashboard_badge_green"
+                        android:gravity="center"
+                        android:text="D"
+                        android:textColor="@android:color/white"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        style="@style/DashboardMetricCodeText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="OK"
+                        android:textColor="@color/semantic_green"
+                        android:layout_marginStart="@dimen/space_sm" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvLivrees"
+                    style="@style/DashboardMetricValueText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/semantic_green"
+                    android:layout_marginBottom="2dp" />
+
+                <TextView
+                    style="@style/DashboardMetricLabelText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Livrees"
+                    android:textColor="@color/text_muted" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_marginStart="@dimen/space_sm"
+                android:layout_marginTop="@dimen/space_sm"
+                android:background="@drawable/card_stat_red"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:elevation="@dimen/elevation_sm">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="@dimen/space_sm">
+
+                    <TextView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/dashboard_badge_red"
+                        android:gravity="center"
+                        android:text="E"
+                        android:textColor="@android:color/white"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        style="@style/DashboardMetricCodeText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ERR"
+                        android:textColor="@color/semantic_red"
+                        android:layout_marginStart="@dimen/space_sm" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvProblemes"
+                    style="@style/DashboardMetricValueText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/semantic_red"
+                    android:layout_marginBottom="2dp" />
+
+                <TextView
+                    style="@style/DashboardMetricLabelText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Problemes"
+                    android:textColor="@color/text_muted" />
+            </LinearLayout>
+        </GridLayout>
+
+        <LinearLayout
+            android:id="@+id/cardProfil"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/dashboard_profile_card"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="@dimen/space_lg"
+            android:paddingEnd="@dimen/space_lg"
+            android:layout_marginBottom="@dimen/space_xxl"
+            android:elevation="@dimen/elevation_md"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="@drawable/dashboard_badge_blue"
+                android:gravity="center"
+                android:text="P"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:layout_marginEnd="10dp" />
+
+            <TextView
+                style="@style/DashboardProfileTitleText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Statistiques" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=">"
+                android:textSize="20sp"
+                android:textColor="@color/text_subtle" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/DashboardSectionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EQUIPE EN LIGNE"
+            android:layout_marginBottom="@dimen/space_md" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:layout_marginBottom="@dimen/space_xxl">
+
+            <LinearLayout
+                android:id="@+id/layoutEquipe"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingBottom="@dimen/space_xs" />
+        </HorizontalScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="@dimen/space_md">
+
+            <TextView
+                style="@style/DashboardSectionText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="LIVRAISONS EN ERREUR" />
+
+            <TextView
+                android:id="@+id/btnVoirTout"
+                style="@style/DashboardActionLinkText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voir tout"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutLivraisonsErreur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="@dimen/space_xxl" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="@dimen/space_md">
+
+            <TextView
+                style="@style/DashboardSectionText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="RETOURS EN ATTENTE DEPOT" />
+
+            <TextView
+                android:id="@+id/btnVoirRetours"
+                style="@style/DashboardActionLinkText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voir tout"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutRetoursEnAttente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="@dimen/space_xxl" />
+
+        <TextView
+            style="@style/DashboardSectionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STATS PAR LIVREUR"
+            android:layout_marginBottom="@dimen/space_md" />
+
+        <LinearLayout
+            android:id="@+id/layoutParLivreur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="@dimen/space_xxl" />
+
+        <TextView
+            style="@style/DashboardSectionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STATS PAR CLIENT"
+            android:layout_marginBottom="@dimen/space_md" />
+
+        <LinearLayout
+            android:id="@+id/layoutParClient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="@dimen/space_md" />
+
+    </LinearLayout>
+</ScrollView>

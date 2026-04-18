@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0F4F8">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#1F4E79"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvNomLivreur"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnDeconnexion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Déconnexion"
+            android:textSize="12sp"
+            android:backgroundTint="#C00000"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- ✅ Bouton messages avec badge bien visible -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <Button
+            android:id="@+id/btnVoirMessages"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Voir messages du contrôleur"
+            android:backgroundTint="#E67E22"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- ✅ Badge rouge bien visible en dehors du bouton -->
+        <TextView
+            android:id="@+id/tvBadge"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginEnd="4dp"
+            android:layout_marginTop="-10dp"
+            android:background="@drawable/badge_background"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:elevation="8dp"
+            android:visibility="gone" />
+
+    </RelativeLayout>
+
+    <!-- Bouton Scanner QR Code -->
+    <Button
+        android:id="@+id/btnScannerQR"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="Scanner QR Code colis"
+        android:backgroundTint="#2C3E50"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnVoirRetours"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="Mes retours"
+        android:backgroundTint="#C0392B"
+        android:textColor="#FFFFFF" />
+
+    <!-- Titre liste -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mes livraisons du jour"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1F4E79"
+        android:paddingStart="16dp"
+        android:paddingBottom="8dp" />
+
+    <!-- Liste livraisons -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+</LinearLayout>

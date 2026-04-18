@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/dashboard_bg">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_xl">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="EQUIPE"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_strong"
+                android:layout_marginBottom="2dp" />
+
+            <TextView
+                android:id="@+id/tvEquipeMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 livreurs"
+                android:textSize="12sp"
+                android:textColor="@color/text_muted"
+                android:layout_marginBottom="@dimen/space_lg" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/dashboard_profile_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_lg"
+                android:layout_marginBottom="@dimen/space_xl"
+                android:elevation="@dimen/elevation_sm">
+
+                <TextView
+                    style="@style/DashboardSectionText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="RECHERCHE DE LIVRAISONS"
+                    android:layout_marginBottom="@dimen/space_md" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Rechercher par date"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_strong"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="@dimen/space_sm" />
+
+                <Button
+                    android:id="@+id/btnChoisirDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="CHOISIR UNE DATE"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/semantic_blue"
+                    android:textColor="@android:color/white"
+                    android:layout_marginBottom="@dimen/space_sm" />
+
+                <TextView
+                    android:id="@+id/tvDateChoisie"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="13sp"
+                    android:textColor="@color/semantic_green"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+                    android:layout_marginBottom="@dimen/space_md" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/border_soft"
+                    android:layout_marginBottom="@dimen/space_md" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Rechercher par nom du livreur"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_strong"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="@dimen/space_sm" />
+
+                <EditText
+                    android:id="@+id/etLivreur"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Ex: Mohamed, Ahmed..."
+                    android:inputType="textPersonName"
+                    android:background="@drawable/input_background"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:layout_marginBottom="@dimen/space_lg" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnRechercher"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="@dimen/space_sm"
+                        android:text="RECHERCHER"
+                        android:textStyle="bold"
+                        android:backgroundTint="@color/brand_ink"
+                        android:textColor="@android:color/white" />
+
+                    <Button
+                        android:id="@+id/btnReset"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="@dimen/space_sm"
+                        android:text="REINITIALISER"
+                        android:textStyle="bold"
+                        android:backgroundTint="@color/text_subtle"
+                        android:textColor="@android:color/white" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvResultatCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:paddingTop="@dimen/space_md"
+                    android:visibility="gone" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="360dp"
+                    android:paddingTop="@dimen/space_md"
+                    android:nestedScrollingEnabled="true"
+                    android:scrollbars="vertical"
+                    android:clipToPadding="false" />
+
+            </LinearLayout>
+
+            <TextView
+                style="@style/DashboardSectionText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="LIVREURS"
+                android:layout_marginBottom="@dimen/space_md" />
+
+            <LinearLayout
+                android:id="@+id/layoutEquipeCards"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

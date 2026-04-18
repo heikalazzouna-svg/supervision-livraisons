@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvTitre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1F4E79"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="État de la livraison :"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- RadioGroup pour les états -->
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbEnCours"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="En cours"
+                android:checked="true"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/rbLivre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Livré"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/rbNonLivre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Non livré"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/rbReporte"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reporté"
+                android:textSize="15sp" />
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remarques (obligatoire si Non livré / Reporté) :"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etRemarques"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="100dp"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:hint="Ex: Client absent, numéro incorrect..."
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnEnregistrer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enregistrer"
+            android:backgroundTint="#1F4E79"
+            android:textColor="#FFFFFF"
+            android:padding="14dp" />
+
+    </LinearLayout>
+</ScrollView>

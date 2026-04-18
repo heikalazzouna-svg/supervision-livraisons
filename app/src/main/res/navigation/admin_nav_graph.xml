@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/admin_nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.supervisionlivraisons.controleur.DashboardFragment"
+        android:label="Index" />
+
+    <fragment
+        android:id="@+id/retoursEnAttenteFragment"
+        android:name="com.example.supervisionlivraisons.controleur.RetoursEnAttenteFragment"
+        android:label="Retours" />
+    <fragment
+        android:id="@+id/scannerFragment"
+        android:name="com.example.supervisionlivraisons.controleur.ScannerFragment"
+        android:label="Scan" />
+
+    <fragment
+        android:id="@+id/rechercheFragment"
+        android:name="com.example.supervisionlivraisons.controleur.RechercheFragment"
+        android:label="Equipe" />
+
+    <fragment
+        android:id="@+id/profilFragment"
+        android:name="com.example.supervisionlivraisons.controleur.ProfilFragment"
+        android:label="Profil" />
+
+    <fragment
+        android:id="@+id/livraisonsJourFragment"
+        android:name="com.example.supervisionlivraisons.controleur.LivraisonsJourFragment"
+        android:label="Livraisons" />
+
+    <fragment
+        android:id="@+id/messagerieFragment"
+        android:name="com.example.supervisionlivraisons.controleur.MessagerieFragment"
+        android:label="Messagerie">
+        <action
+            android:id="@+id/to_conversation"
+            app:destination="@id/conversationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/listeLivraisonsFragment"
+        android:name="com.example.supervisionlivraisons.controleur.ListeLivraisonsFragment"
+        android:label="Toutes les livraisons" />
+
+    <fragment
+        android:id="@+id/livraisonsErreurFragment"
+        android:name="com.example.supervisionlivraisons.controleur.LivraisonsErreurFragment"
+        android:label="Livraisons en erreur" />
+
+    <fragment
+        android:id="@+id/statistiquesFragment"
+        android:name="com.example.supervisionlivraisons.controleur.StatistiquesFragment"
+        android:label="Statistiques" />
+
+    <fragment
+        android:id="@+id/conversationFragment"
+        android:name="com.example.supervisionlivraisons.controleur.ConversationFragment"
+        android:label="Conversation">
+        <argument
+            android:name="livreurId"
+            app:argType="integer" />
+        <argument
+            android:name="nomLivreur"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

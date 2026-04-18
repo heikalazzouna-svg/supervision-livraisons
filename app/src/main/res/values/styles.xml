@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="DashboardWelcomeText">
+        <item name="android:textSize">@dimen/dashboard_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_strong</item>
+    </style>
+
+    <style name="DashboardDateText">
+        <item name="android:textSize">@dimen/dashboard_date</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="DashboardSectionText">
+        <item name="android:textSize">@dimen/dashboard_section</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <style name="DashboardMetricCodeText">
+        <item name="android:textSize">@dimen/metric_code</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="DashboardMetricValueText">
+        <item name="android:textSize">@dimen/metric_value</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="DashboardMetricLabelText">
+        <item name="android:textSize">@dimen/metric_label</item>
+    </style>
+
+    <style name="DashboardProfileTitleText">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_strong</item>
+    </style>
+
+    <style name="DashboardActionLinkText">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/semantic_blue</item>
+    </style>
+
+</resources>
